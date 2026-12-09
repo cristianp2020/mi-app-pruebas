@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tareas</title>
+  <style>
+    body { font-family: sans-serif; max-width: 400px; margin: 50px auto; }
+    input, button { padding: 8px; font-size: 16px; }
+    ul { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Mis Tareas</h1>
+  <input id="nueva-tarea" type="text" placeholder="Escribe una tarea..." />
+  <button id="btn-agregar" onclick="agregar()">Agregar</button>
+  <ul id="lista"></ul>
+
+  <script>
+    function agregar() {
+      const input = document.getElementById('nueva-tarea');
+      if (!input.value.trim()) return;
+      const li = document.createElement('li');
+      li.textContent = input.value;
+      document.getElementById('lista').appendChild(li);
+      input.value = '';
+    }
+  </script>
+</body>
+</html>

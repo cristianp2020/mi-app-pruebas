@@ -1,0 +1,12 @@
+{
+  "name": "mi-app-pruebas",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx serve public -l 3000",
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "serve": "^14.2.4"
+  }
+}
